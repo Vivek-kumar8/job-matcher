@@ -398,7 +398,7 @@ const styles = {
   applyButton: {
     padding: '7px 10px',
     borderRadius: '999px',
-    border: '1px solid #4f46e5',ls
+    border: '1px solid #4f46e5',
     background: 'transparent',
     color: '#e5e7eb',
     cursor: 'pointer',
